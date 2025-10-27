@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>LearningMate Assignment</title>
+    <link rel="stylesheet" href="fontawesome-free-5.15.1-web/css/all.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="container">
+
+                    <!-- for mobile view start here -->
+                    <div class="">
+                        <div class="menuMobile">
+                            <ul class="setField rightMenu">
+                                <li class="active menuIcon1"><i class="fas fa-search setGrey"></i>                              
+                                </li>
+                                <li class="menuIcon2">
+                                    <div class="round badge"><span>1</span></div>
+                                    <i class="fas fa-comment-alt setGrey"></i>
+                                </li>
+                                <li class="menuIcon3"><i class="fas fa-ellipsis-h setGrey"></i>
+
+                                </li>
+                            </ul>
+
+                            <div class="listBox liBox1">
+                                <div>
+                                    <input type="text" id="takeEvent" onkeyup="setEvent()" placeholder="Search for events.." title="search event">
+                                    <ul id="listFilter">
+                                        <li><a href="#">A word</a></li>
+                                        <li><a href="#">b word</a></li>
+                                        <li><a href="#">c word</a></li>
+                                        <li><a href="#">d word</a></li>
+                                        <li><a href="#">event---5</a></li>
+                                        <li><a href="#">event---6</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="listBox liBox2">
+                                <ul>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                   
+                                </ul>
+                            </div>
+                            <div class="listBox liBox3">
+                                <ul>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                    <li>Lorem ipsum dolor sit.</li>
+                                </ul>
+                            </div>
+                            
+                            
+                        </div>
+                    </div>
+                    <div class=""></div>
+
+
+
+
+                    <!-- for mobile view end here -->
+
+
+
+        <div class="flex-container respoFlex">
+            <aside>
+                <div class="outerView">
+                    <div class="viewSet">
+                        <div class="flex-container profileTag">
+                            <div class="profileImg"></div>
+                            <div>
+                                <p>What is your next event</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="taskSet">
+                        <ul>
+                            <li class="tablinks active" onclick="calenderSet(event, 'day')">Day</li>
+                            <li class="tablinks" onclick="calenderSet(event, 'week')">Week</li>
+                            <li class="tablinks" onclick="calenderSet(event, 'month')">Month</li>
+                        </ul>
+                    </div>
+
+                    <div class="tabcontent" id="day">
+                        <div class="calenderSection active">
+
+                            <div>
+                                <div class="slideshow-container">
+                                    <div class="mySlides fade">
+                                        <div>
+                                            <div class="calender">
+                                                <h1>Monday</h1>
+                                                <h1>28 Sep</h1>
+                                            </div>
+                                            <div class="reminder">
+                                                <span>13.00 - 14.00</span>
+                                                <p>Lunch with Petr</p>
+                                            </div>
+                                            <div class="reminder">
+                                                <span>17.00 - 19.00</span>
+                                                <p>Drink with jessica</p>
+                                            </div>
+                                            <div class="reminder">
+                                                <span>20.00 - 00.00</span>
+                                                <p>Birthday Party</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="mySlides fade">
+                                        <div class="">
+                                            <div>
+                                                <div class="calender">
+                                                    <h1>Tuesday</h1>
+                                                    <h1>29 Sep</h1>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>13.00 - 14.00</span>
+                                                    <p>Lunch with Petr</p>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>17.00 - 19.00</span>
+                                                    <p>Drink with jessica</p>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>20.00 - 00.00</span>
+                                                    <p>Birthday Party</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="mySlides fade">
+                                        <div class="">
+                                            <div>
+                                                <div class="calender">
+                                                    <h1>Wednesday</h1>
+                                                    <h1>30 Sep</h1>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>13.00 - 14.00</span>
+                                                    <p>Lunch with Petr</p>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>17.00 - 19.00</span>
+                                                    <p>Drink with jessica</p>
+                                                </div>
+                                                <div class="reminder">
+                                                    <span>20.00 - 00.00</span>
+                                                    <p>Birthday Party</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <br>
+
+
+
+
+
+                            <div>
+                                <i class="fas fa-chevron-left setGrey leftC next" onclick="plusSlides(-1)"></i>
+                                <i class="fas fa-chevron-right setGrey rightC prev" onclick="plusSlides(1)"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calenderSection tabcontent" id="week">Lorem ipsum dolor sit, amet consectetur
+                        adipisicing elit. Ad odio a aut sunt tenetur reiciendis optio maxime delectus quisquam?
+                        Voluptas.</div>
+                    <div class="calenderSection tabcontent" id="month">Lorem ipsum, dolor sit amet consectetur
+                        adipisicing elit. Dolor, esse.</div>
+
+
+                </div>
+
+                <div class="inrBx1">
+
+                </div>
+
+                <div class="inrBx2"></div>
+            </aside>
+            <section class="sectionBx">
+                <div class="menu">
+                    <div class="">
+                        <ul class="setField feedSet">
+                            <li class="tablinks1 active" onclick="feedEvent(event, 'Feed')">Feed</li>
+                            <li class="tablinks1 " onclick="feedEvent(event, 'Popular')">Popular</li>
+                            <li class="tablinks1 " onclick="feedEvent(event, 'Around')">Around</li>
+                        </ul>
+                    </div>
+                    <div class="">
+                        <ul class="setField rightMenu">
+                            <li class="active menuIcon1"><i class="fas fa-search setGrey"></i>
+                                <div class="listBox liBox1 fade">
+                                    <div>
+                                        <input type="text" id="takeEvent_a" onkeyup="setEvent_a()" placeholder="Search for events.." title="search event">
+                                        <ul id="listFilter_a">
+                                            <li><a href="#">A word</a></li>
+                                            <li><a href="#">b word</a></li>
+                                            <li><a href="#">c word</a></li>
+                                            <li><a href="#">d word</a></li>
+                                            <li><a href="#">event---5</a></li>
+                                            <li><a href="#">event---6</a></li>
+                                        </ul>
+                                    </div>                                       
+                                </div>                                                       
+                            </li>
+                            <li class="menuIcon2">
+                                <div class="round badge"><span>1</span></div>
+                                <i class="fas fa-comment-alt setGrey"></i>
+                                <div class="listBox liBox2 fade">
+                                    <ul>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                    </ul>
+                                </div>                                
+                            </li>
+                            <li class="menuIcon3"><i class="fas fa-ellipsis-h setGrey"></i>
+                                <div class="listBox liBox3 fade">
+                                    <ul>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                        <li>Lorem ipsum dolor sit.</li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>   
+                <div class="flex-container outbox ">
+                    <section class="inrBx_a">
+                        <div id="Feed" class="tabcontent1">
+                            <div class="slideSet">
+                                <h5 class="setGrey">28 Sep - 19.00</h5>
+                                <h2 class="setBrown">My First date from Tinder</h2>
+                                <div class="flex-container">
+                                    <div class="nameTag flexSet">
+            
+                                        <div class="container_img">
+                                            <div class="item">
+                                                <div class="roundSet female1"></div>
+                                                <!-- <img src="https://www.kirupa.com/images/orange.png" /> -->
+                                            </div>
+                                            <div class="circle" style="animation-delay: -3s"></div>
+                                            <div class="circle" style="animation-delay: -2s"></div>
+                                            <div class="circle" style="animation-delay: -1s"></div>
+                                            <div class="circle" style="animation-delay: 0s"></div>
+                                        </div>
+            
+            
+                                        <div class="namebx setBrown">
+                                            <p>Rebacca Heart</p>
+                                        </div>
+                                    </div>
+            
+                                    <div class="alignSet flex-container">
+                                        <div class="nameTag ">
+                                            <i onclick="setBlue(this)" class="fas fa-heart likeIcon setGrey"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">35</p>
+                                            </div>
+                                        </div>
+                                        <div class="nameTag ">
+                                            <i onclick="setBlue(this)" class="fas fa-comment-alt setGrey"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">8</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+            
+                            <div class="slideSet">
+                                <h5 class="setGrey">28 Sep</h5>
+                                <h2 class="setBrown">New Episode of Game of Thrones</h2>
+            
+                                <div class="flex-container">
+                                    <div class="nameTag flexSet">
+            
+            
+            
+                                        <div class="container_img">
+                                            <div class="item">
+                                                <div class="roundSet female2"></div>
+                                                <!-- <img src="https://www.kirupa.com/images/orange.png" /> -->
+                                            </div>
+                                            <div class="circle" style="animation-delay: -3s"></div>
+                                            <div class="circle" style="animation-delay: -2s"></div>
+                                            <div class="circle" style="animation-delay: -1s"></div>
+                                            <div class="circle" style="animation-delay: 0s"></div>
+                                        </div>
+            
+            
+                                        <div class="namebx setBrown">
+                                            <p>Nicole Green</p>
+                                        </div>
+                                    </div>
+            
+                                    <div class="alignSet flex-container">
+                                        <div class="nameTag ">
+            
+                                            <i onclick="setBlue(this)" class="fas fa-heart likeIcon setGrey setBlue"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">35</p>
+                                            </div>
+                                        </div>
+                                        <div class="nameTag ">
+                                            <i onclick="setBlue(this)"  class="fas fa-comment-alt setGrey"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">8</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+            
+                            <div class="slideSet slideBg">
+                                <div class="flex-container">
+                                    <div class="nameTag flexSet">
+            
+                                        <div class="container_img">
+                                            <div class="item">
+                                                <div class="roundSet female3"></div>
+                                                
+                                            </div>
+                                            <div class="circle" style="animation-delay: -3s"></div>
+                                            <div class="circle" style="animation-delay: -2s"></div>
+                                            <div class="circle" style="animation-delay: -1s"></div>
+                                            <div class="circle" style="animation-delay: 0s"></div>
+                                        </div>
+            
+                                        <div class="namebx setBrown ">
+                                            <p><b>Emily Ramos</b> Finally! Can't wait to watch!</p>
+                                            <h5 class="setGrey">3 Day's ago</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="">
+                                <form>
+                                    <input class="comment" name="comment" placeholder="Write Comment" />
+                                </form>
+                            </div>
+            
+                            <div class="slideSet">
+                                <h5 class="setGrey">28 Sep</h5>
+                                <h2 class="setBrown">Sleeping Whole day</h2>
+            
+                                <div class="flex-container">
+                                    <div class="nameTag flexSet">
+                                        <div class="container_img">
+                                            <div class="item">
+                                                <div class="roundSet male1"></div>
+                                               
+                                            </div>
+                                            <div class="circle" style="animation-delay: -3s"></div>
+                                            <div class="circle" style="animation-delay: -2s"></div>
+                                            <div class="circle" style="animation-delay: -1s"></div>
+                                            <div class="circle" style="animation-delay: 0s"></div>
+                                        </div>
+                                        <div class="namebx setBrown">
+                                            <p>Eric Oberian</p>
+                                        </div>
+                                    </div>
+            
+                                    <div class="alignSet flex-container">
+                                        <div class="nameTag ">
+            
+                                            <i onclick="setBlue(this)" class="fas fa-heart likeIcon setGrey"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">35</p>
+                                            </div>
+                                        </div>
+                                        <div class="nameTag ">
+                                            <i onclick="setBlue(this)" class="fas fa-comment-alt setGrey"></i>
+                                            <div class="namebx">
+                                                <p class="setBrown">8</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div id="Popular" class="tabcontent1 ">
+                            <div class="alignBox">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores officia minus iste!
+                                    Recusandae expedita, obcaecati aliquid corporis deleniti quidem. Sequi quaerat
+                                    delectus animi! Minus cum tenetur maxime culpa consectetur eius?</p>
+                            </div>
+                        </div>
+                        <div id="Around" class="tabcontent1 ">
+                            <div class="alignBox">
+                                <p>
+                                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit officia sunt aliquam
+                                    obcaecati rem consequuntur eum suscipit maiores, exercitationem illo, magnam
+                                    cupiditate odit ipsam dignissimos! Amet facere repudiandae neque minima dolor fugit
+                                    totam commodi, delectus iusto, error architecto modi ratione.
+            
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+            
+            
+                    <section class="inrBx_b">
+                        <h4 class="recentAct">Recent Activity</h4>
+            
+                        <div class="flex-container ">
+                            <div class="nameTag flexSet">
+                                <div class="container_img round">
+                                    <div class="item">
+                                        <div class="roundSet round female2"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Peter Lowark</b> Linked</p>
+                                    <h5 class="setGrey">Dessel event</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="flex-container ">
+            
+                            <div class="nameTag flexSet">
+                                <div class="container_img round">
+                                    <div class="item">
+                                        <div class="roundSet round male2"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Rebecca heart</b> Started</p>
+                                    <h5 class="setGrey">Jessica event</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+            
+            
+                        <div class="flex-container ">
+                            <div class="nameTag flexSet">
+                                <div class="container_img round">
+                                    <div class="item">
+                                        <div class="roundSet round female1"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Jessica Feriz</b> Started</p>
+                                    <h5 class="setGrey">following <b>John Nozel</b></h5>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="flex-container ">
+                            <div class="nameTag flexSet">
+                                <!-- <div class="roundSet sideSlide"></div> -->
+                                <div class="container_img round">
+                                    <div class="item">
+                                        <div class="roundSet round male2"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Eric Obrian</b> Linked Johnas event </p>
+                                    <h5 class="setGrey">Johnas Event</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+            
+                        <div class="flex-container ">
+                            <div class="nameTag flexSet">
+                                <div class="container_img round">
+                                    <div class="item">
+                                        <div class="roundSet round female2"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Nicolla Green</b> Commented</p>
+                                    <h5 class="setGrey">Johnas Event</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+            
+            
+            
+                        <h4 class="recentAct mt-2">Who to follow</h4>
+            
+                        <div class="flex-container mt-2">
+                            <div class="nameTag flexSet">
+                                <!-- <div class="roundSet slideBxBig"></div> -->
+                                <div class="container_img ">
+                                    <div class="item">
+                                        <div class="roundSet female1"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Emily Ramos</b> </p>
+                                    <h5 class="setGrey">Designer</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="flex-container mt-2">
+                            <div class="nameTag flexSet">
+                                <div class="container_img ">
+                                    <div class="item">
+                                        <div class="roundSet female3"></div>
+                                    </div>
+                                    <div class="circle" style="animation-delay: -3s"></div>
+                                    <div class="circle" style="animation-delay: -2s"></div>
+                                </div>
+                                <div class="namebx setBrown">
+                                    <p><b>Danniel Price</b></p>
+                                    <h5 class="setGrey">Writter</h5>
+                                </div>
+                            </div>
+                        </div>
+            
+                    </section>
+                </div>                             
+            </section>
+
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- <header>
+        <div class="outerLogo">
+        <div class="btnMenu">
+                <img src="images/menu.png">
+                <p>Menu</p>
+            </div>
+            <P class="logo">Logo</P>
+
+        <div class="innerTag">
+            <ul>
+                <li>Text courses</li>
+                <li> > </li>
+                <li> First Page </li>
+            </ul>
+        </div>
+    </div>
+        <div class="closeBtn">
+            <img src="images/menu.png">
+            <p>Close</p>
+        </div>
+    </header>
+    <hr/>
+    <div class="container">
+        <div class="box">
+            <h2> The Butterfield Process</h2>
+            <p class="paragraph">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt nam cum officiis
+                voluptatibus quaerat dicta tempora perferendis quod earum alias recusandae laboriosam ex, veniam dolores
+                quasi voluptatem asperiores quo numquam aperiam! Veniam eveniet quo, placeat laborum recusandae commodi
+                fugiat repellendus sunt totam sapiente consequatur error, veritatis similique nisi quod vero.</p>
+            <i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, qui.</i>
+            <button class="buttonSet">
+                continue
+            </button>
+        </div>
+
+        <div class="box">
+            <div class="outbox">
+                <div class="btnMenu">
+                    <p>Alision</p>
+                    <img src="images/m_img1.jpg">
+                    <p>Menu</p>
+                </div>
+                <div>
+                    <p class="innerTxt">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt nam cum officiis voluptatibus
+                        quaerat dicta tempora perferendis quod earum alias recusandae laboriosam ex, veniam dolores
+                        quasi voluptatem asperiores quo numquam aperiam! Veniam eveniet quo, placeat laborum recusandae
+                        commodi fugiat repellendus sunt totam sapiente consequatur error, veritatis similique nisi quod
+                        vero.</p>
+                </div>
+                </p>
+            </div>
+
+            <div class="outbox">
+                <div class="btnMenu">
+                    <p>Alision</p>
+                    <img src="images/m_img1.jpg">
+                    <p>Menu</p>
+                </div>
+                <div>
+                    <p class="innerTxt">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt nam cum officiis voluptatibus
+                        quaerat dicta tempora perferendis quod earum alias recusandae laboriosam ex, veniam dolores
+                        quasi voluptatem asperiores quo numquam aperiam! Veniam eveniet quo, placeat laborum recusandae
+                        commodi fugiat repellendus sunt totam sapiente consequatur error, veritatis similique nisi quod
+                        vero.</p>
+                </div>
+                </p>
+            </div>           
+        </div>  
+
+    </div> -->
+
+    <script src="js/3.5.1.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

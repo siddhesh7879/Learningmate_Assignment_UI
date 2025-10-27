@@ -1,0 +1,67 @@
+@mixin round($width, $height){
+    width:$width;
+    height:$height;
+    border-radius:100%;
+    -moz-border-radius:100%;
+    -webkit-border-radius:100%;
+}
+
+.container_img {
+
+    @include round(60px, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+
+    .item {
+        z-index: 100;
+        padding: 5px;
+        .round{ @include round(36px, 36px);}
+        img {
+            @include round(60px, 60px);
+            
+          }
+      }
+      .circle {
+        @include round(100px, 100px);  
+        background-color: deepskyblue;
+        position: absolute;
+        opacity: 0;
+        animation: scaleIn 4s infinite cubic-bezier(.36, .11, .89, .32);    
+    }
+  }
+  .round{@include round(44px, 44px);
+}
+
+  @keyframes scaleIn {
+    from {
+      transform: scale(0.3, 0.3);
+      opacity: 0.2;
+    }
+    to {
+      transform: scale(1, 1);
+      opacity: 0;
+    }
+  }
+
+
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
